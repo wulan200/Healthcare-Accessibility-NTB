@@ -1,0 +1,11 @@
+wilayah_key,stabilitas_prioritas,skor_6_indikator,skor_4_indikator,jumlah_gap_penduduk,jumlah_gap_spasial,rekomendasi_analitis
+SUMBAWA,Sinyal kuat dan konsisten,5,3,2,3,"Evaluasi pemerataan fasilitas rumah sakit dan klinik, serta kaji kebutuhan layanan berdasarkan luas wilayah dan persebaran penduduk."
+DOMPU,Sinyal kuat dan konsisten,5,3,2,3,"Evaluasi pemerataan fasilitas rumah sakit dan klinik, serta kaji kebutuhan layanan berdasarkan luas wilayah dan persebaran penduduk."
+BIMA,Sinyal kuat dan konsisten,5,3,2,3,"Evaluasi pemerataan fasilitas rumah sakit dan klinik, serta kaji kebutuhan layanan berdasarkan luas wilayah dan persebaran penduduk."
+LOMBOK BARAT,Sinyal kuat dan konsisten,4,3,3,1,Evaluasi rasio ketiga jenis fasilitas terhadap penduduk serta distribusi fasilitas antar kecamatan.
+SUMBAWA BARAT,Sinyal kuat dan konsisten,4,3,1,3,Evaluasi ketersediaan rumah sakit dan pemerataan fasilitas pada wilayah dengan kepadatan penduduk rendah.
+LOMBOK UTARA,Sinyal kuat dan konsisten,3,3,2,1,Evaluasi pemerataan fasilitas dan kebutuhan pelayanan pada wilayah dengan rasio fasilitas relatif rendah.
+LOMBOK TENGAH,Sinyal berubah antar skenario,3,2,3,0,Lakukan validasi lebih lanjut terhadap jumlah klinik dan evaluasi kebutuhan fasilitas berdasarkan pertumbuhan serta persebaran penduduk.
+LOMBOK TIMUR,Sinyal berubah antar skenario,3,2,3,0,Lakukan validasi lebih lanjut terhadap jumlah klinik dan evaluasi kebutuhan fasilitas berdasarkan pertumbuhan serta persebaran penduduk.
+KOTA MATARAM,Sinyal terindikasi konsisten,1,1,1,0,"Pertahankan pemantauan ketersediaan fasilitas, khususnya jenis fasilitas yang rasionya berada di bawah rata-rata provinsi."
+KOTA BIMA,Tidak ada sinyal dari benchmark,0,0,0,0,Pertahankan pemantauan ketersediaan dan distribusi fasilitas untuk memastikan kebutuhan pelayanan tetap dapat dipenuhi.

@@ -1,0 +1,11 @@
+﻿wilayah_key,jumlah_rumah_sakit,koordinat_rs_tersedia,jumlah_puskesmas,non_rawat_inap,rawat_inap,validasi_jumlah,jumlah_profil_klinik,koordinat_klinik_valid,klinik_belum_layak_pemetaan,profil_klinik_kandidat_duplikasi,profil_klinik_tidak_terindikasi_duplikasi,total_profil_fasilitas,total_koordinat_tersedia
+LOMBOK BARAT,2,2,20,10,10,True,37,28,9,0,37,59,30
+LOMBOK TENGAH,6,6,29,0,29,True,53,38,15,4,49,88,44
+LOMBOK TIMUR,9,8,35,0,35,True,53,43,10,0,53,97,51
+LOMBOK UTARA,1,1,8,1,7,True,20,19,1,2,18,29,20
+SUMBAWA,3,2,26,1,25,True,18,15,3,0,18,47,17
+SUMBAWA BARAT,1,1,10,1,9,True,13,7,6,0,13,24,8
+DOMPU,2,1,10,0,10,True,5,3,2,0,5,17,4
+BIMA,1,0,21,0,21,True,3,2,1,0,3,25,2
+KOTA MATARAM,16,15,11,6,5,True,116,103,13,5,111,143,118
+KOTA BIMA,5,5,7,6,1,True,16,11,5,2,14,28,16
